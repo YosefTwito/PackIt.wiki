@@ -1,4 +1,4 @@
-* This class represents Fruit.
+* This class represents a Fruit.
 * Can be a banana or an apple.
 * @authors _YosefTwito_ and _EldarTakach_
 
@@ -15,7 +15,7 @@
 ### The functions of the Fruit are:
 
 Getters/Setters :
-* to adjust an existing Robot.
+* to adjust an existing Fruit.
 
 Constructors:
 1. Fruit().
