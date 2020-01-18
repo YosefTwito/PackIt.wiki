@@ -1,4 +1,4 @@
-## _Welcome to the PackIt wiki!_
+## _Welcome to PackIt wiki!_
 
 This project is a game (looks like packman) based on the "Maze of Waze" project.
 
