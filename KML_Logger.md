@@ -8,5 +8,8 @@
 
 ### _Some Screenshots:_
 
-gotta add !!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+![Untitled22222](https://user-images.githubusercontent.com/57401163/72687125-a6f16500-3b03-11ea-8822-d8fb06d42da1.png)
+
+![Untitled225552](https://user-images.githubusercontent.com/57401163/72687135-b53f8100-3b03-11ea-9d46-fe3f27b28621.png)
+
 
