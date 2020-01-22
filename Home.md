@@ -18,7 +18,7 @@ This project is a game (looks like packman) based on the "Maze of Waze" project.
 
 ### Game Management classes: 
 
-* **[MyGame](https://github.com/YosefTwito/PackIt/wiki/MyGame)** , **[GameManager](https://github.com/YosefTwito/PackIt/wiki/GameManager):** Those are the main game classes where we make the algorithms for the logical part of the game.
+* **[MyGame](https://github.com/YosefTwito/PackIt/wiki/MyGame):** This is the main game class where we make the algorithms for the logical part of the game.
 
 * **[KML_Logger](https://github.com/YosefTwito/PackIt/wiki/KML_Logger):** This class makes a kml file from our game (can show the time stamps on google-earth).
 
