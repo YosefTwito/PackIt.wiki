@@ -11,6 +11,7 @@
 3. Point3D pos - location.
 4. int from - from which node it comes.
 5. int to - to which node it goes.
+6. int tag - to mark fruits that are being visited.
 
 ### The functions of the Fruit are:
 
