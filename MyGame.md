@@ -19,4 +19,5 @@
 5. nextNodeManual(Robot r,int src,int dest) - checks if the manual player chose a valid move and preforms it.
 6. nextNode() - random walk on the graph.
 7. getNextNode() - calculates the node that its best to go to.
+8. goGo() - the main driver of the game.
  
